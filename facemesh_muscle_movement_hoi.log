@@ -1,0 +1,10 @@
+2026-02-17 00:28:31,476 - INFO - Start Pipeline
+2026-02-17 00:28:31,476 - INFO - Setting random seed 42
+2026-02-17 00:28:31,476 - INFO - Loading precomputed features
+2026-02-17 00:28:31,478 - INFO - Extracting features using facemesh.muscle_movement modality
+2026-02-17 00:28:31,479 - INFO - Loading cached features for facemesh.muscle_movement from /media/laouen.belloli/Lao_data/data/fleni/brm_data/features/facemesh/musclemovement_components-60_epoch-None_set-hoi_hoi-5e38_features.pkl
+2026-02-17 00:28:31,482 - INFO - Aggregating features
+2026-02-17 00:28:31,488 - INFO - Splitting dataset in repeated folds
+2026-02-17 00:28:31,496 - INFO - Training one clasifier per modality
+2026-02-17 00:28:31,496 - INFO - Skipping (modality=facemesh, feautures=musclemovement_components-60_epoch-None_set-hoi_hoi-5e38_features trigger=cookie-jar tag=) already exists.
+2026-02-17 00:28:31,496 - INFO - Running (modality=facemesh, feautures=musclemovement_components-60_epoch-None_set-hoi_hoi-5e38_features trigger=fireman tag=).

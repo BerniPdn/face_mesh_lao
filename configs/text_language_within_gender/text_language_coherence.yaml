@@ -1,0 +1,18 @@
+cache: true
+
+tag: 'within_gender'
+
+base_path: null # set from environment variable
+
+features: 
+  - text:
+    - name: 'language'
+      language: 'es'
+      feature_set: ['coherence']
+
+splitter:
+  name: 'withingender'
+  repetitions: 500
+
+classifier:
+  pca: True

@@ -1,0 +1,18 @@
+name: fleni_pipeline
+channels:
+  - conda-forge
+dependencies:
+  - python-dotenv
+  - ipykernel
+  - pandas
+  - ruamel.yaml
+  - tqdm
+  - opencv
+  - joblib
+  - requests
+  - ruamel
+  - seaborn
+  - scipy
+  - scikit-learn
+  - jinja2
+prefix: /home/laouen.belloli/miniforge3/envs/fleni_pipeline

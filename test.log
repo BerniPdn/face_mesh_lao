@@ -1,0 +1,9 @@
+2026-02-18 13:43:38,997 - INFO - Start Pipeline
+2026-02-18 13:43:38,997 - INFO - Setting random seed 42
+2026-02-18 13:43:38,998 - INFO - Loading precomputed features
+2026-02-18 13:43:38,999 - INFO - Extracting features using text.language modality
+2026-02-18 13:43:39,001 - INFO - Loading cached features for text.language from experiments/features/text/language_lang-es_set-coherence+fluence_features.pkl
+2026-02-18 13:43:39,003 - INFO - Aggregating features
+2026-02-18 13:43:39,010 - INFO - Splitting dataset in repeated folds
+2026-02-18 13:43:39,584 - INFO - Training one clasifier per modality
+2026-02-18 13:43:39,584 - INFO - Running (modality=text, feautures=language_lang-es_set-coherence+fluence_features trigger=cookie-jar tag=_cross_gender).

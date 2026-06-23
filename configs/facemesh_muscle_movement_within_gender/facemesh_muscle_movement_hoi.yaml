@@ -1,0 +1,25 @@
+cache: true
+
+tag: 'within_gender'
+
+base_path: null # set from environment variable
+
+features:
+  - facemesh:
+    - name: 'muscle_movement'
+      n_components: 60
+      epoch_size: null # No epocing
+      feature_set: ['hoi']
+      hoi_params:
+        max_order: 10
+        n_samples: 10000
+        max_iter: 1000
+        repeat: 10000
+        metrics: ['o']
+
+splitter:
+  name: 'withingender'
+  repetitions: 500
+
+classifier:
+  pca: False
